@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Book</title>
+</head>
+<body bgcolor="#fff8dc">
+
+<center>
+
+<h1>Add New Book</h1>
+
+<form>
+
+Book Name:<br>
+<input type="text"><br><br>
+
+Author:<br>
+<input type="text"><br><br>
+
+Category:<br>
+<input type="text"><br><br>
+
+Price:<br>
+<input type="number"><br><br>
+
+<input type="submit" value="Add Book">
+
+</form>
+
+<br>
+
+<a href="index.html">Home</a>
+
+</center>
+
+</body>
+</html>
